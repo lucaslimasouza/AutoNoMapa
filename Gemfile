@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'rails', '3.2.3'
+gem 'rails', '8.1.2'
 gem 'mysql2'
 gem 'heroku'
 gem 'thin'
@@ -12,7 +12,7 @@ group :assets do
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   gem 'therubyracer', :platform => :ruby
   gem 'uglifier', '>= 1.0.3'
-  gem 'sass-rails', '~> 3.1'
+  gem 'sass-rails', '~> 6.0'
   gem 'bootstrap-sass', '~> 2.1.1.0'
   gem 'coffee-rails'
 end
